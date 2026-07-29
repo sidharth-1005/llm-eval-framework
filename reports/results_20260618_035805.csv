@@ -1,0 +1,21 @@
+provider,model,prompt_id,category,success,response_len,input_tokens,output_tokens,error,accuracy,accuracy_method,hallucination_rate,hallucination_method,schema_compliance,json_valid,latency_ms,latency_ms_per_tok,cost_usd,cost_per_1k_output
+openai,gpt-4o,inst_0092,instruction_following,False,0,0,0,RetryError[<Future at 0x21a8487a750 state=finished raised RateLimitError>],0.0,error,1.0,error,0.0,False,12225.34,12225.3377,0.0,0.0
+openai,gpt-4o,inst_0007,instruction_following,False,0,0,0,RetryError[<Future at 0x21a8492bf20 state=finished raised RateLimitError>],0.0,error,1.0,error,0.0,False,9384.54,9384.5432,0.0,0.0
+openai,gpt-4o,sum_0024,summarisation,False,0,0,0,RetryError[<Future at 0x21a849e0530 state=finished raised RateLimitError>],0.0,error,1.0,error,0.0,False,9362.72,9362.7238,0.0,0.0
+openai,gpt-4o,sum_0105,summarisation,False,0,0,0,RetryError[<Future at 0x21a849eee70 state=finished raised RateLimitError>],0.0,error,1.0,error,0.0,False,9187.61,9187.6072,0.0,0.0
+openai,gpt-4o,qa_0017,factual_qa,False,0,0,0,RetryError[<Future at 0x21a84929520 state=finished raised RateLimitError>],0.0,error,1.0,error,0.0,False,9290.47,9290.467,0.0,0.0
+openai,gpt-4o,qa_0040,factual_qa,False,0,0,0,RetryError[<Future at 0x21a849fa300 state=finished raised RateLimitError>],0.0,error,1.0,error,0.0,False,9079.73,9079.7284,0.0,0.0
+openai,gpt-4o,code_0054,code_generation,False,0,0,0,RetryError[<Future at 0x21a849c98e0 state=finished raised RateLimitError>],0.0,error,1.0,error,0.0,False,9137.13,9137.1333,0.0,0.0
+openai,gpt-4o,code_0038,code_generation,False,0,0,0,RetryError[<Future at 0x21a8487b590 state=finished raised RateLimitError>],0.0,error,1.0,error,0.0,False,9363.02,9363.016,0.0,0.0
+openai,gpt-4o,ext_0093,structured_extraction,False,0,0,0,RetryError[<Future at 0x21a84a0ef00 state=finished raised RateLimitError>],0.0,error,1.0,error,0.0,False,9006.43,9006.4288,0.0,0.0
+openai,gpt-4o,ext_0010,structured_extraction,False,0,0,0,RetryError[<Future at 0x21a849ee6c0 state=finished raised RateLimitError>],0.0,error,1.0,error,0.0,False,9088.06,9088.062,0.0,0.0
+groq,llama-3.3-70b-versatile,inst_0092,instruction_following,True,53,52,11,,0.0,llm_judge,0.2,llm_judge,1.0,,322.38,29.307,3.9e-05,0.003579
+groq,llama-3.3-70b-versatile,inst_0007,instruction_following,True,117,52,37,,0.0,llm_judge,0.2,llm_judge,1.0,,182.68,4.9372,6e-05,0.001619
+groq,llama-3.3-70b-versatile,sum_0024,summarisation,True,417,106,81,,0.0,llm_judge,0.5,ragas_faithfulness_proxy,1.0,,340.47,4.2033,0.000127,0.001562
+groq,llama-3.3-70b-versatile,sum_0105,summarisation,True,385,120,87,,0.0,llm_judge,0.5,ragas_faithfulness_proxy,1.0,,304.04,3.4948,0.00014,0.001604
+groq,llama-3.3-70b-versatile,qa_0017,factual_qa,True,2104,41,461,,0.0,exact_match,0.2,llm_judge,1.0,,1529.53,3.3179,0.000388,0.000842
+groq,llama-3.3-70b-versatile,qa_0040,factual_qa,True,99,46,27,,0.0,exact_match,0.2,llm_judge,1.0,,140.29,5.1958,4.8e-05,0.001795
+groq,llama-3.3-70b-versatile,code_0054,code_generation,True,2741,48,708,,0.0,llm_judge,0.2,llm_judge,1.0,,1431.05,2.0213,0.000588,0.00083
+groq,llama-3.3-70b-versatile,code_0038,code_generation,True,1283,48,303,,0.0,llm_judge,0.2,llm_judge,1.0,,628.93,2.0757,0.000268,0.000883
+groq,llama-3.3-70b-versatile,ext_0093,structured_extraction,True,150,234,58,,0.0,llm_judge_fallback,0.5,ragas_faithfulness_proxy,1.0,True,199.47,3.4391,0.000184,0.00317
+groq,llama-3.3-70b-versatile,ext_0010,structured_extraction,True,214,234,79,,0.0,llm_judge_fallback,0.5,ragas_faithfulness_proxy,1.0,True,254.55,3.2221,0.0002,0.002538

@@ -1,0 +1,11 @@
+provider,model,prompt_id,category,success,response_len,input_tokens,output_tokens,error,accuracy,accuracy_method,hallucination_rate,hallucination_method,schema_compliance,json_valid,latency_ms,latency_ms_per_tok,cost_usd,cost_per_1k_output
+groq,llama-3.3-70b-versatile,sum_0024,summarisation,True,417,106,81,,1.0,llm_judge,0.0,ragas_faithfulness_proxy,1.0,,768.99,9.4937,0.000127,0.001562
+groq,llama-3.3-70b-versatile,sum_0105,summarisation,True,385,120,87,,1.0,llm_judge,0.0,ragas_faithfulness_proxy,1.0,,310.09,3.5643,0.00014,0.001604
+groq,llama-3.3-70b-versatile,inst_0092,instruction_following,True,53,52,11,,1.0,llm_judge,0.0,llm_judge,1.0,,122.17,11.1061,3.9e-05,0.003579
+groq,llama-3.3-70b-versatile,inst_0007,instruction_following,True,117,52,37,,0.5,llm_judge,0.0,llm_judge,1.0,,194.54,5.2578,6e-05,0.001619
+groq,llama-3.3-70b-versatile,code_0054,code_generation,True,1457,48,399,,1.0,llm_judge,0.0,llm_judge,1.0,,925.16,2.3187,0.000344,0.000861
+groq,llama-3.3-70b-versatile,code_0038,code_generation,True,1283,48,303,,1.0,llm_judge,0.0,llm_judge,1.0,,682.6,2.2528,0.000268,0.000883
+groq,llama-3.3-70b-versatile,qa_0017,factual_qa,True,2104,41,461,,0.0,exact_match,0.0,llm_judge,1.0,,1574.69,3.4158,0.000388,0.000842
+groq,llama-3.3-70b-versatile,qa_0040,factual_qa,True,99,46,27,,0.0,exact_match,0.0,llm_judge,1.0,,196.99,7.2959,4.8e-05,0.001795
+groq,llama-3.3-70b-versatile,ext_0093,structured_extraction,True,150,234,58,,1.0,llm_judge_fallback,0.0,ragas_faithfulness_proxy,1.0,True,241.27,4.1599,0.000184,0.00317
+groq,llama-3.3-70b-versatile,ext_0010,structured_extraction,True,214,234,79,,0.5,llm_judge_fallback,0.0,ragas_faithfulness_proxy,1.0,True,282.05,3.5703,0.0002,0.002538

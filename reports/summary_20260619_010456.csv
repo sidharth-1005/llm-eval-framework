@@ -1,0 +1,2 @@
+provider,accuracy_mean,hallucination_rate_mean,latency_ms_mean,latency_ms_per_tok_mean,cost_usd_mean,cost_per_1k_output_mean,schema_compliance_mean,weighted_score
+groq,0.7,0.0,529.855,5.24353,0.0001798,0.0018453,1.0,0.3834
